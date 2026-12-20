@@ -319,8 +319,4 @@ from TUM RGB-D (CC BY 4.0), Virtual KITTI 2 (CC BY-NC-SA 3.0), Argoverse 2 (CC B
 Argoverse Terms of Use) and Bonn RGB-D Dynamic and remain subject to their terms
 ([docs/DATA.md](docs/DATA.md)). No model weights or third-party code are redistributed.
 
-## Acknowledgements
 
-We thank the authors of DUSt3R, MASt3R, MonST3R, VGGT, π³, MapAnything and RAFT for releasing their
-models and code, and the creators of TUM RGB-D, Virtual KITTI 2, Argoverse 2 and Bonn RGB-D Dynamic for
-their datasets.
